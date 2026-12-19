@@ -1,85 +1,457 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#080d14">
-<meta name="description" content="Selected engineering and applied AI case studies from Michael Robinson.">
-<title>Michael Robinson | Engineering Portfolio</title>
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link href="portfolio.css" rel="stylesheet">
-</head>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Michael Gary Robinson Jr. is a lead software engineer specializing in distributed systems, AI systems, modernization, and technical leadership.">
+    <meta name="theme-color" content="#080d14">
+    
+    
+    <link rel="icon" type="image/svg+xml" href="https://www.michaelrobinsonjr.com/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="original-app.css" />
+    <link rel="stylesheet" href="original-components.css" />
+    
+    <title>Michael Robinson — Lead Software Engineer</title><link rel="stylesheet" href="github-additions.css"></head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap top-inner">
-    <a class="brand" href="#main" aria-label="Michael Robinson, portfolio home"><img src="mark.svg" alt="" width="38" height="38"><span>MICHAEL ROBINSON<small>ENGINEERING PORTFOLIO</small></span></a>
-    <nav aria-label="Portfolio"><a href="#work">Case studies</a><a href="#education">Education</a><a href="https://www.michaelrobinsonjr.com/">Personal site <span aria-hidden="true">↗</span></a></nav>
-  </div>
-</header>
-<main id="main">
-  <section class="hero" aria-labelledby="title">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="kicker"><span></span> LEAD SOFTWARE ENGINEER</p>
-        <h1 id="title">CLEAR, <em>RESILIENT</em><br> SOFTWARE.</h1>
-        <p class="intro">I build and modernize software in regulated environments. This portfolio shows how I approach applied AI: test the model, check where it fails, and make the limits clear.</p>
-        <div class="actions"><a class="button primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a><a class="button quiet" href="https://github.com/Michaelrob777">GitHub profile <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="player">
-        <div class="player-top"><span>ENGINEERING</span><span>MR / JR</span></div>
-        <div class="portrait"><img src="https://www.michaelrobinsonjr.com/assets/michael-robinson.png" width="1122" height="1402" alt="Michael Robinson in the football trading-card style of his personal website" fetchpriority="high"></div>
-        <div class="player-bottom"><span>MICHAEL<br><strong>ROBINSON</strong></span><span class="player-pos">LEAD<br>SWE</span></div>
-      </div>
-    </div>
-  </section>
-  <section id="work" class="work" aria-labelledby="work-title">
-    <div class="wrap">
-      <p class="kicker"><span></span> 01 / SELECTED WORK</p>
-      <div class="section-head"><h2 id="work-title">THE <em>CASE STUDIES.</em></h2><p>Three UT Austin projects, from language models to computer vision.</p></div>
-      <div class="grid">
-        <article class="project" aria-labelledby="bbc-title">
-          <div class="score"><span>01 / TEXT CLASSIFICATION</span><strong>95.73<span>%</span></strong><small>HELD-OUT ACCURACY</small><i aria-hidden="true"></i></div>
-          <div class="project-copy">
-            <h3 id="bbc-title">BBC news classification</h3>
-            <p>Compared a supervised CNN-RNN with LDA and BERTopic. Kept classification accuracy separate from topic coherence because they measure different things.</p>
-            <ul class="tags" aria-label="Technologies"><li>TensorFlow</li><li>Gensim</li><li>BERTopic</li></ul>
-            <a class="project-link" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/bbc-news-classification/README.md">Read the BBC case study <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="project" aria-labelledby="nli-title">
-          <div class="score"><span>02 / MODEL EVALUATION</span><strong class="score-word">NLI</strong><small>ELECTRA-SMALL · CONTRAST SETS</small><i aria-hidden="true"></i></div>
-          <div class="project-copy">
-            <h3 id="nli-title">ELECTRA robustness</h3>
-            <p>Tested whether synonym-based training augmentation helped an inference model handle contrast examples. The result was exploratory, not a broad robustness claim.</p>
-            <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>Transformers</li><li>SNLI</li></ul>
-            <a class="project-link" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/electra-robustness/README.md">Read the ELECTRA case study <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="project" aria-labelledby="vision-title">
-          <div class="score"><span>03 / COMPUTER VISION</span><strong>91.05<span>%</span></strong><small>PEAK VALIDATION ACCURACY</small><i aria-hidden="true"></i></div>
-          <div class="project-copy">
-            <h3 id="vision-title">SuperTuxKart image classification</h3>
-            <p>Trained a compact CNN on six simulator image categories and tracked its validation performance in TensorBoard.</p>
-            <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>torchvision</li><li>TensorBoard</li></ul>
-            <a class="project-link" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/supertuxkart-image-classification/README.md">Read the SuperTuxKart case study <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </div>
-      <p class="footnote">Case studies summarize the experiments. Course code, datasets, and model weights are not distributed here.</p>
-    </div>
-  </section>
-  <section id="education" class="education" aria-labelledby="education-title">
-    <div class="wrap ed-grid">
-      <div><p class="kicker"><span></span> 02 / EDUCATION</p><h2 id="education-title">TECHNICAL <em>DEPTH.</em></h2></div>
-      <dl><div><dt>M.S., Artificial Intelligence</dt><dd>The University of Texas at Austin</dd></div><div><dt>M.S., Computer Science</dt><dd>University of Louisville</dd></div></dl>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap end"><p>MICHAEL ROBINSON <span> / </span> ENGINEERING PORTFOLIO</p><a href="https://www.michaelrobinsonjr.com/">Back to michaelrobinsonjr.com <span aria-hidden="true">↗</span></a></div></footer>
-</body>
-</html>
+
+<div class="site-shell" data-program="texas"><a class="skip-link" href="#main">Skip to main content</a>
+
+    
+    <div class="broadcast-grain" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"><span class="cursor-label" id="cursor-label"></span></div>
+
+    
+    <div class="intro-veil" id="intro-veil" aria-hidden="true"><div class="intro-shutter intro-shutter-top"></div>
+        <div class="intro-shutter intro-shutter-bottom"></div>
+        <div class="intro-core"><div class="intro-crest-row"><span class="intro-crest-pill"><img src="https://www.michaelrobinsonjr.com/assets/mascots/citadel-bulldog-mark.png" alt></span>
+                <span class="intro-crest-pill"><img src="https://www.michaelrobinsonjr.com/assets/mascots/texas-longhorn-mark.png" alt></span>
+                <span class="intro-crest-pill"><img src="https://www.michaelrobinsonjr.com/assets/mascots/louisville-cardinal-mark.png" alt></span>
+                <span class="intro-crest-pill"><img src="https://www.michaelrobinsonjr.com/assets/mascots/rowan-prof-mark.png" alt></span></div>
+            <div class="intro-title-row"><span class="intro-badge">MR</span>
+                <span class="intro-title">MICHAEL ROBINSON · LEAD SOFTWARE ENGINEER</span></div>
+            <div class="intro-bar-track"><div class="intro-bar-fill" id="intro-beam"></div></div>
+            <div class="intro-readout"><span>LOADING PORTFOLIO</span>
+                <span class="intro-counter" id="intro-counter">000</span></div></div></div>
+
+    
+    <aside class="chapter-rail" id="chapter-rail" aria-label="Section navigation"><div class="rail-track" aria-hidden="true"><div class="rail-progress" id="rail-progress"></div></div>
+        <nav class="rail-dots" aria-label="Jump to section"><a href="#top" class="rail-dot is-active" data-chapter-link="01" aria-label="Profile"><span>KO</span><em>Profile</em></a>
+            <a href="#work" class="rail-dot" data-chapter-link="02" aria-label="Selected work"><span>20</span><em>Work</em></a>
+            <a href="#expertise" class="rail-dot" data-chapter-link="03" aria-label="The Playbook"><span>40</span><em>Playbook</em></a>
+            <a href="#experience" class="rail-dot" data-chapter-link="04" aria-label="Professional Drive"><span>50</span><em>Professional Drive</em></a>
+            <a href="#education" class="rail-dot" data-chapter-link="05" aria-label="Education"><span>20</span><em>Education</em></a>
+            <a href="#contact" class="rail-dot" data-chapter-link="06" aria-label="Start a conversation"><span>TD</span><em>Connect</em></a></nav></aside>
+
+    
+    <header class="site-header" id="site-header"><a class="brand" href="#top" data-magnetic data-cursor="magnetic" aria-label="Michael Robinson, back to top"><span class="brand-shield"><span>MR</span>
+                <i class="brand-live-dot" aria-hidden="true"></i></span>
+            <span class="brand-copy"><span class="brand-name">MICHAEL ROBINSON</span>
+                <span class="brand-sub">LEAD SOFTWARE ENGINEER</span></span></a>
+        <nav class="nav-links" aria-label="Primary navigation"><a href="#work" data-magnetic data-cursor="magnetic"><span>Work</span></a>
+            <a href="#expertise" data-magnetic data-cursor="magnetic"><span>Playbook</span></a>
+            <a href="#experience" data-magnetic data-cursor="magnetic"><span>Experience</span></a>
+            <a href="#education" data-magnetic data-cursor="magnetic"><span>Education</span></a>
+            <a class="nav-linkedin" href="https://www.linkedin.com/in/michael-robinson-jr-570a03158" target="_blank" rel="noopener noreferrer" data-magnetic data-cursor="magnetic" aria-label="Michael Robinson on LinkedIn (opens in a new tab)" title="LinkedIn Profile"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                <span class="nav-linkedin-text">LinkedIn</span></a>
+            <button type="button" class="nav-contact" data-magnetic data-cursor="action"><span>Let’s talk</span>
+                <span class="arrow-glyph" aria-hidden="true">↗</span></button></nav></header>
+
+    <main id="main"><section class="hero scene-panel" data-scene="01" data-theme="dark" id="top" aria-labelledby="hero-title"><canvas class="hero-canvas" id="hero-field" aria-hidden="true"></canvas>
+            <div class="stadium-floodlights" aria-hidden="true"></div>
+            <div class="hero-yardlines" aria-hidden="true"></div>
+
+            <div class="hero-inner"><div class="hero-copy"><h1 id="hero-title" class="hero-headline"><span class="line-mask"><span class="line-inner" style="--line-i: 0;">I TURN COMPLEX</span></span>
+                        <span class="line-mask"><span class="line-inner" style="--line-i: 1;">SYSTEMS INTO</span></span>
+                        <span class="line-mask"><span class="line-inner" style="--line-i: 2;"><em class="varsity-accent">CLEAR, RESILIENT</em> SOFTWARE.
+                            </span></span></h1>
+
+                    <p class="hero-intro hero-stagger" style="--stagger: 0;">
+                        I’m Michael Gary Robinson Jr., a technical leader with 8+ years of experience building production systems,
+                        modernizing legacy platforms, and turning ambitious ideas into maintainable software. Now pursuing an MBA
+                        at The Citadel, I connect engineering decisions to the business outcomes they serve.
+                    </p>
+
+                    <div class="hero-actions hero-stagger" style="--stagger: 1;"><a class="btn btn-primary" href="#work" data-magnetic data-cursor="action"><span class="btn-label">Explore selected work</span>
+                            <span class="btn-icon" aria-hidden="true">↓</span></a>
+                        <button class="btn btn-outline" type="button" data-magnetic data-cursor="magnetic"><span class="btn-label">Let’s talk</span>
+                            <span class="btn-icon" aria-hidden="true">↗</span></button></div>
+
+                    
+                    <div class="stat-bug-strip hero-stagger" style="--stagger: 2;" aria-label="Career highlights"><div class="stat-bug"><span class="stat-kicker">EXPERIENCE</span>
+                            <strong data-count-to="8" data-count-suffix="+">8+</strong>
+                            <span class="stat-desc">years building<br>production systems</span></div>
+                        <div class="stat-bug"><span class="stat-kicker">ACADEMICS</span>
+                            <strong data-count-to="3" data-count-suffix="×">3×</strong>
+                            <span class="stat-desc">graduate degrees<br>AI · CS · MBA in progress</span></div>
+                        <div class="stat-bug"><span class="stat-kicker">STRATEGY</span>
+                            <strong>ALIGN</strong>
+                            <span class="stat-desc">business strategy<br>with technology</span></div></div></div>
+
+                
+                <div class="trading-card-stage" data-parallax="portrait"><div class="trading-card" data-tilt="card"><div class="card-foil-edge" aria-hidden="true"></div>
+                        <div class="foil-glare" aria-hidden="true"></div>
+
+                        <div class="tc-inner"><div class="tc-header"><div class="tc-tier-badge"><span class="tc-tier-num">8+</span>
+                                    <span class="tc-tier-meta"><strong>LEAD</strong><em>YRS EXP</em></span></div>
+                                <div class="tc-brand-tag"><span>MICHAEL ROBINSON</span>
+                                    <em>COLLECTOR EDITION · 1 OF 1</em></div>
+                                <div class="tc-crest-medallion" title="The University of Texas at Austin"><img class="mascot-img mascot-texas" src="https://www.michaelrobinsonjr.com/assets/mascots/texas-longhorn-mark.png" alt="TEXAS mascot" /></div></div>
+
+                            
+                            <figure class="tc-artwork"><img src="https://www.michaelrobinsonjr.com/assets/michael-robinson.png" alt="Michael Gary Robinson Jr. football trading card portrait" width="1122" height="1402">
+                                <div class="tc-vignette" aria-hidden="true"></div>
+                                <figcaption class="tc-nameplate"><span class="tc-name">MICHAEL ROBINSON</span>
+                                    <span class="tc-sub-row"><span class="tc-role-pill">LEAD SOFTWARE ENGINEER</span></span></figcaption></figure>
+
+                            
+                            <div class="tc-schools-panel" role="group" aria-label="Collegiate experience by school &#x2014; click to switch stadium theme"><div class="tc-schools-head"><span>COLLEGIATE EXPERIENCE</span>
+                                    <span>SELECT SCHOOL THEME</span></div>
+                                <div class="tc-school-grid"><button type="button" class="tc-school-tile tc-school-citadel " title="Activate The Citadel, Military College of South Carolina theme" data-cursor="magnetic"><span class="tc-tile-crest"><img class="mascot-img mascot-citadel" src="https://www.michaelrobinsonjr.com/assets/mascots/citadel-bulldog-mark.png" alt="THE CITADEL" /></span>
+                                            <span class="tc-tile-copy"><span class="tc-tile-top"><strong>THE CITADEL</strong>
+                                                    <em>NOW</em></span>
+                                                <span class="tc-tile-degree">MBA</span>
+                                                <span class="tc-tile-focus">Business &amp; Tech Strategy</span></span></button><button type="button" class="tc-school-tile tc-school-texas is-active" title="Activate The University of Texas at Austin theme" aria-pressed data-cursor="magnetic"><span class="tc-tile-crest"><img class="mascot-img mascot-texas" src="https://www.michaelrobinsonjr.com/assets/mascots/texas-longhorn-mark.png" alt="TEXAS" /></span>
+                                            <span class="tc-tile-copy"><span class="tc-tile-top"><strong>UT AUSTIN</strong>
+                                                    <em>&#x27;25</em></span>
+                                                <span class="tc-tile-degree">M.S. AI</span>
+                                                <span class="tc-tile-focus">ML &amp; Optimization</span></span></button><button type="button" class="tc-school-tile tc-school-louisville " title="Activate University of Louisville theme" data-cursor="magnetic"><span class="tc-tile-crest"><img class="mascot-img mascot-louisville" src="https://www.michaelrobinsonjr.com/assets/mascots/louisville-cardinal-mark.png" alt="LOUISVILLE" /></span>
+                                            <span class="tc-tile-copy"><span class="tc-tile-top"><strong>LOUISVILLE</strong>
+                                                    <em>&#x27;22</em></span>
+                                                <span class="tc-tile-degree">M.S. CS</span>
+                                                <span class="tc-tile-focus">Systems &amp; Architecture</span></span></button><button type="button" class="tc-school-tile tc-school-rowan " title="Activate Rowan University theme" data-cursor="magnetic"><span class="tc-tile-crest"><img class="mascot-img mascot-rowan" src="https://www.michaelrobinsonjr.com/assets/mascots/rowan-prof-mark.png" alt="ROWAN" /></span>
+                                            <span class="tc-tile-copy"><span class="tc-tile-top"><strong>ROWAN</strong>
+                                                    <em>&#x27;17</em></span>
+                                                <span class="tc-tile-degree">B.A. C&amp;I</span>
+                                                <span class="tc-tile-focus">Computing &amp; CS Minor</span></span></button></div></div></div></div>
+
+                    <p class="field-hint" aria-hidden="true"><span class="hint-icon">◈</span> Move cursor across hero to morph Longhorn, AI, Computer &amp; &lt;/&gt;
+                    </p></div></div>
+
+            
+            <div class="bottomline-bar" aria-hidden="true"><div class="bottomline-tag"><span class="bl-pulse"></span>
+                    <span>MICHAEL ROBINSON</span></div>
+                <div class="bottomline-viewport"><div class="ticker-track" id="ticker-track"><span>SYSTEM DESIGN</span><i>◆</i><span>TECHNICAL LEADERSHIP</span><i>◆</i><span>BUSINESS STRATEGY</span><i>◆</i><span>AI SYSTEMS</span><i>◆</i><span>PLATFORM MODERNIZATION</span><i>◆</i><span>THE CITADEL MBA</span><i>◆</i><span>UT AUSTIN M.S. AI</span><i>◆</i><span>LOUISVILLE M.S. CS</span><i>◆</i><span>ROWAN B.A.</span><i>◆</i>
+                        <span>SYSTEM DESIGN</span><i>◆</i><span>TECHNICAL LEADERSHIP</span><i>◆</i><span>BUSINESS STRATEGY</span><i>◆</i><span>AI SYSTEMS</span><i>◆</i><span>PLATFORM MODERNIZATION</span><i>◆</i><span>THE CITADEL MBA</span><i>◆</i><span>UT AUSTIN M.S. AI</span><i>◆</i><span>LOUISVILLE M.S. CS</span><i>◆</i><span>ROWAN B.A.</span><i>◆</i>
+                        <span>SYSTEM DESIGN</span><i>◆</i><span>TECHNICAL LEADERSHIP</span><i>◆</i><span>BUSINESS STRATEGY</span><i>◆</i><span>AI SYSTEMS</span><i>◆</i><span>PLATFORM MODERNIZATION</span><i>◆</i><span>THE CITADEL MBA</span><i>◆</i><span>UT AUSTIN M.S. AI</span><i>◆</i><span>LOUISVILLE M.S. CS</span><i>◆</i><span>ROWAN B.A.</span><i>◆</i></div></div></div></section>
+
+        
+        <section class="manifesto-band" data-theme="dark" aria-label="Chalk talk quote"><div class="manifesto-inner"><div class="broadcast-section-tag"><span class="tag-pill">CHALK TALK</span>
+                    <span class="tag-rule" aria-hidden="true"></span></div>
+                <blockquote class="manifesto-quote"><p class="manifesto-statement" id="manifesto-text"><span class="scrub-word " data-word-index="0">&#x201C;By</span> <span class="scrub-word is-accent" data-word-index="1">wisdom</span> <span class="scrub-word " data-word-index="2">a</span> <span class="scrub-word " data-word-index="3">house</span> <span class="scrub-word " data-word-index="4">is</span> <span class="scrub-word " data-word-index="5">built,</span> <span class="scrub-word " data-word-index="6">and</span> <span class="scrub-word " data-word-index="7">through</span> <span class="scrub-word is-accent" data-word-index="8">understanding</span> <span class="scrub-word " data-word-index="9">it</span> <span class="scrub-word " data-word-index="10">is</span> <span class="scrub-word " data-word-index="11">established.&#x201D;</span> </p>
+                    <footer class="manifesto-author reveal-up">— Proverbs 24:3</footer></blockquote></div></section>
+
+        
+        <section class="section work-section scene-panel" data-scene="02" data-theme="dark" id="work" aria-labelledby="work-title"><div class="section-header reveal-up"><div class="section-title-group"><p class="kicker"><span class="kicker-chip">Selected Work</span></p>
+                    <h2 id="work-title">IDEAS, <em class="varsity-accent">SHIPPED.</em></h2></div>
+                <p class="section-lead">
+                    Live products with distinct personalities, built to turn a broad business idea into polished digital experiences.
+                </p></div>
+
+            <div class="project-showcase project-grid-2x2"><a class="project-card project-card--highlight reveal-curtain" href="https://cardboardfort.org" target="_blank" rel="noopener noreferrer" data-tilt="card" data-cursor="view" aria-label="Visit Cardboard Fort, opens in a new tab"><div class="card-spotlight" aria-hidden="true"></div>
+                    <div class="project-top-meta"><span class="project-index">FEATURED FILM</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span></div>
+                    <div class="project-visual"><div class="browser-chrome" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span>
+                            <span class="chrome-url">cardboardfort.org</span>
+                            <span class="chrome-badge">LIVE</span></div>
+                        <div class="project-viewport"><img src="https://www.michaelrobinsonjr.com/assets/projects/cardboard-fort-live.png" alt="Cardboard Fort website preview" loading="lazy"></div></div>
+                    <div class="project-footer"><div><p class="project-tagline">Safer technology for families</p>
+                            <h3>Cardboard Fort</h3></div>
+                        <span class="project-cta">Visit live site <span aria-hidden="true">↗</span></span></div></a>
+
+                <a class="project-card reveal-curtain" href="https://christinarobinsonrealtor.com" target="_blank" rel="noopener noreferrer" data-tilt="card" data-cursor="view" aria-label="Visit Christina Robinson Realtor, opens in a new tab"><div class="card-spotlight" aria-hidden="true"></div>
+                    <div class="project-top-meta"><span class="project-index">GAME FILM</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span></div>
+                    <div class="project-visual"><div class="browser-chrome browser-chrome--light" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span>
+                            <span class="chrome-url">christinarobinsonrealtor.com</span>
+                            <span class="chrome-badge">LIVE</span></div>
+                        <div class="project-viewport"><img src="https://www.michaelrobinsonjr.com/assets/projects/christina-robinson-live.png" alt="Christina Robinson Realtor website preview" loading="lazy"></div></div>
+                    <div class="project-footer"><div><p class="project-tagline">Modern real estate experience</p>
+                            <h3>Christina Robinson Realtor</h3></div>
+                        <span class="project-cta">Visit live site <span aria-hidden="true">↗</span></span></div></a>
+
+                <a class="project-card reveal-curtain" href="https://chickdinner.com" target="_blank" rel="noopener noreferrer" data-tilt="card" data-cursor="view" aria-label="Visit Chick Dinner, opens in a new tab"><div class="card-spotlight" aria-hidden="true"></div>
+                    <div class="project-top-meta"><span class="project-index">GAME FILM</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span></div>
+                    <div class="project-visual"><div class="browser-chrome browser-chrome--light" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span>
+                            <span class="chrome-url">chickdinner.com</span>
+                            <span class="chrome-badge">LIVE</span></div>
+                        <div class="project-viewport"><img src="https://www.michaelrobinsonjr.com/assets/projects/chick-dinner-live.png" alt="Chick Dinner website preview" loading="lazy"></div></div>
+                    <div class="project-footer"><div><p class="project-tagline">Social dining, reimagined</p>
+                            <h3>Chick Dinner</h3></div>
+                        <span class="project-cta">Visit live site <span aria-hidden="true">↗</span></span></div></a>
+
+                <a class="project-card reveal-curtain" href="https://poesullivan.com" target="_blank" rel="noopener noreferrer" data-tilt="card" data-cursor="view" aria-label="Visit Poe Sullivan, opens in a new tab"><div class="card-spotlight" aria-hidden="true"></div>
+                    <div class="project-top-meta"><span class="project-index">GAME FILM</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span></div>
+                    <div class="project-visual"><div class="browser-chrome browser-chrome--light" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span>
+                            <span class="chrome-url">poesullivan.com</span>
+                            <span class="chrome-badge">LIVE</span></div>
+                        <div class="project-viewport"><img src="https://www.michaelrobinsonjr.com/assets/projects/poe-sullivan-live.png" alt="Poe Sullivan website preview" loading="lazy"></div></div>
+                    <div class="project-footer"><div><p class="project-tagline">Professional digital presence</p>
+                            <h3>Poe Sullivan</h3></div>
+                        <span class="project-cta">Visit live site <span aria-hidden="true">↗</span></span></div></a></div><div class="github-case-studies" id="github-case-studies" aria-labelledby="github-case-title"><div class="section-header reveal-up"><div class="section-title-group"><p class="kicker"><span class="kicker-chip">GitHub Portfolio</span></p><h2 id="github-case-title">APPLIED AI, <em class="varsity-accent">CASE BY CASE.</em></h2></div><p class="section-lead">Three UT Austin experiments and an invitation to review my code.</p></div><div class="project-showcase project-grid-2x2"><a class="project-card project-card--highlight reveal-curtain" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/bbc-news-classification/README.md" data-tilt="card" data-cursor="view"><div class="card-spotlight" aria-hidden="true"></div><div class="project-top-meta"><span class="project-index">01 / APPLIED NLP</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-visual"><div class="browser-chrome" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span><span class="chrome-url">Michaelrob777</span><span class="chrome-badge">GITHUB</span></div><div class="project-viewport"><svg xmlns="http://www.w3.org/2000/svg" class="case-preview" width="800" height="390" viewBox="0 0 800 390" role="img" aria-label="HELD-OUT ACCURACY 95.73%"><defs><pattern id="case-dot-0" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor"/></pattern></defs><rect class="case-board" width="800" height="390"/><rect class="case-grid" x="0" y="0" width="800" height="390" fill="url(#case-dot-0)"/><path class="case-rule" d="M54 69H746M54 321H746M617 70v251"/><path class="case-wire" d="M655 243v-82l38-37 31 37v82m-69-27h69m-51-79h33"/><text x="58" y="113" class="case-eyebrow">HELD-OUT ACCURACY</text><text x="54" y="243" class="case-value">95.73%</text><text x="58" y="290" class="case-meta">CNN-RNN    /    TOPIC MODELING</text></svg></div></div><div class="project-footer"><div><p class="project-tagline">95.73% held-out accuracy · CNN-RNN, LDA, and BERTopic</p><h3>BBC news classification</h3></div><span class="project-cta">Read case study <span aria-hidden="true">↗</span></span></div></a>
+<a class="project-card reveal-curtain" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/electra-robustness/README.md" data-tilt="card" data-cursor="view"><div class="card-spotlight" aria-hidden="true"></div><div class="project-top-meta"><span class="project-index">02 / MODEL EVALUATION</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-visual"><div class="browser-chrome" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span><span class="chrome-url">Michaelrob777</span><span class="chrome-badge">GITHUB</span></div><div class="project-viewport"><svg xmlns="http://www.w3.org/2000/svg" class="case-preview" width="800" height="390" viewBox="0 0 800 390" role="img" aria-label="CONTRAST-SET EVALUATION ELECTRA"><defs><pattern id="case-dot-1" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor"/></pattern></defs><rect class="case-board" width="800" height="390"/><rect class="case-grid" x="0" y="0" width="800" height="390" fill="url(#case-dot-1)"/><path class="case-rule" d="M54 69H746M54 321H746M617 70v251"/><path class="case-wire" d="M655 243v-82l38-37 31 37v82m-69-27h69m-51-79h33"/><text x="58" y="113" class="case-eyebrow">CONTRAST-SET EVALUATION</text><text x="54" y="243" class="case-value">ELECTRA</text><text x="58" y="290" class="case-meta">TEXT PAIRS    /    BASELINE COMPARISON</text></svg></div></div><div class="project-footer"><div><p class="project-tagline">Natural language inference · contrast examples and augmentation</p><h3>ELECTRA robustness</h3></div><span class="project-cta">Read case study <span aria-hidden="true">↗</span></span></div></a>
+<a class="project-card reveal-curtain" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/supertuxkart-image-classification/README.md" data-tilt="card" data-cursor="view"><div class="card-spotlight" aria-hidden="true"></div><div class="project-top-meta"><span class="project-index">03 / COMPUTER VISION</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-visual"><div class="browser-chrome" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span><span class="chrome-url">Michaelrob777</span><span class="chrome-badge">GITHUB</span></div><div class="project-viewport"><svg xmlns="http://www.w3.org/2000/svg" class="case-preview" width="800" height="390" viewBox="0 0 800 390" role="img" aria-label="PEAK VALIDATION ACCURACY 91.05%"><defs><pattern id="case-dot-2" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor"/></pattern></defs><rect class="case-board" width="800" height="390"/><rect class="case-grid" x="0" y="0" width="800" height="390" fill="url(#case-dot-2)"/><path class="case-rule" d="M54 69H746M54 321H746M617 70v251"/><path class="case-wire" d="M655 243v-82l38-37 31 37v82m-69-27h69m-51-79h33"/><text x="58" y="113" class="case-eyebrow">PEAK VALIDATION ACCURACY</text><text x="54" y="243" class="case-value">91.05%</text><text x="58" y="290" class="case-meta">PYTORCH    /    TENSORBOARD</text></svg></div></div><div class="project-footer"><div><p class="project-tagline">91.05% peak validation accuracy · six simulator classes</p><h3>SuperTuxKart image classification</h3></div><span class="project-cta">Read case study <span aria-hidden="true">↗</span></span></div></a>
+<a class="project-card reveal-curtain" href="#contact" data-tilt="card" data-cursor="view"><div class="card-spotlight" aria-hidden="true"></div><div class="project-top-meta"><span class="project-index">04 / FOR EMPLOYERS</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-visual"><div class="browser-chrome" aria-hidden="true"><span class="chrome-dots"><i></i><i></i><i></i></span><span class="chrome-url">Michaelrob777</span><span class="chrome-badge">CONTACT</span></div><div class="project-viewport"><svg xmlns="http://www.w3.org/2000/svg" class="case-preview" width="800" height="390" viewBox="0 0 800 390" role="img" aria-label="AVAILABLE UPON REQUEST CODE"><defs><pattern id="case-dot-3" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor"/></pattern></defs><rect class="case-board" width="800" height="390"/><rect class="case-grid" x="0" y="0" width="800" height="390" fill="url(#case-dot-3)"/><path class="case-rule" d="M54 69H746M54 321H746M617 70v251"/><path class="case-wire" d="M655 243v-82l38-37 31 37v82m-69-27h69m-51-79h33"/><text x="58" y="113" class="case-eyebrow">AVAILABLE UPON REQUEST</text><text x="54" y="243" class="case-value">CODE</text><text x="58" y="290" class="case-meta">WORK SAMPLES    /    TECHNICAL WALKTHROUGH</text></svg></div></div><div class="project-footer"><div><p class="project-tagline">Selected code samples I’m permitted to share are available upon request from prospective employers.</p><h3>Code available upon request</h3></div><span class="project-cta">Request samples <span aria-hidden="true">↗</span></span></div></a></div></div></section>
+
+        
+        <section class="section expertise-section scene-panel" data-scene="03" data-theme="light" id="expertise" aria-labelledby="expertise-title"><div class="section-shell-inner"><div class="section-header reveal-up"><div class="section-title-group"><p class="kicker"><span class="kicker-chip">The Playbook</span></p>
+                        <h2 id="expertise-title">DEPTH WHERE <em class="varsity-accent">IT MATTERS.</em></h2></div>
+                    <p class="section-lead">
+                        From code and data to architecture and business context, I work across the system to make the whole product stronger.
+                    </p></div>
+
+                <div class="playbook-deck reveal-up"><div class="playbook-tabs" role="tablist" aria-label="Areas of expertise"><div class="playbook-menu-head"><span>FORMATIONS</span></div><button class="playbook-tab is-active" type="button" role="tab" aria-selected aria-controls="expertise-panel" data-cursor="magnetic"><span class="tab-text"><span class="tab-name">Systems</span>
+                                    <span class="tab-formation">SPREAD ARCHITECTURE</span></span>
+                                <span class="tab-indicator" aria-hidden="true">&#x25B6;</span></button><button class="playbook-tab " type="button" role="tab" aria-controls="expertise-panel" data-cursor="magnetic"><span class="tab-text"><span class="tab-name">AI / ML</span>
+                                    <span class="tab-formation">NEURAL READ OPTION</span></span>
+                                <span class="tab-indicator" aria-hidden="true">&#x2B;</span></button><button class="playbook-tab " type="button" role="tab" aria-controls="expertise-panel" data-cursor="magnetic"><span class="tab-text"><span class="tab-name">Data</span>
+                                    <span class="tab-formation">PIPELINE TELEMETRY</span></span>
+                                <span class="tab-indicator" aria-hidden="true">&#x2B;</span></button><button class="playbook-tab " type="button" role="tab" aria-controls="expertise-panel" data-cursor="magnetic"><span class="tab-text"><span class="tab-name">Languages</span>
+                                    <span class="tab-formation">FULL-ROSTER TOOLKIT</span></span>
+                                <span class="tab-indicator" aria-hidden="true">&#x2B;</span></button><button class="playbook-tab " type="button" role="tab" aria-controls="expertise-panel" data-cursor="magnetic"><span class="tab-text"><span class="tab-name">Leadership</span>
+                                    <span class="tab-formation">COACHING &amp; STRATEGY</span></span>
+                                <span class="tab-indicator" aria-hidden="true">&#x2B;</span></button></div>
+
+                    <div class="playbook-stage" id="expertise-panel" role="tabpanel" tabindex="0" aria-live="polite"><div class="panel-content"><div class="panel-copy"><p class="panel-label">SYSTEMS &#xB7; RELIABILITY &#xB7; SCALE</p>
+                                <h3>Build for the long run.</h3>
+                                <p class="panel-description">Architecture, migration, automation, and performance work that makes complex software easier to trust, evolve, and operate.</p>
+                                <div class="skill-chips"><span class="skill-chip" style="--chip-i: 0;">Distributed systems</span><span class="skill-chip" style="--chip-i: 1;">System migrations</span><span class="skill-chip" style="--chip-i: 2;">Automation tooling</span><span class="skill-chip" style="--chip-i: 3;">Performance optimization</span></div></div>
+
+                            
+                            <div class="chalkboard-viz " aria-hidden><div class="viz-chrome"><span class="viz-dot"></span>
+                                    <span>SPREAD ARCHITECTURE</span></div><svg class="viz-svg" viewBox="0 0 340 260" fill="none"><g stroke="currentColor" stroke-opacity="0.1" stroke-width="1"><path d="M16 60 H324 M16 130 H324 M16 200 H324"></path>
+                                                <path d="M120 45 V225 M220 45 V225" stroke-dasharray="3 11"></path></g>
+                                            <path class="play-route" d="M72 195 L72 115 L145 55" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path class="play-route play-delay" d="M268 195 L268 115 L195 55" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path class="play-route" d="M170 205 L170 140 L250 105" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 5"></path>
+                                            <polygon points="148,52 135,54 143,64" fill="var(--accent)"></polygon>
+                                            <polygon points="192,52 205,54 197,64" fill="var(--accent)"></polygon>
+                                            <polygon points="254,103 241,102 246,112" fill="var(--gold)"></polygon>
+                                            <g stroke="#ffffff" stroke-width="2.2" fill="#0d1624"><circle cx="130" cy="195" r="7"></circle>
+                                                <circle cx="150" cy="195" r="7"></circle>
+                                                <rect x="163" y="188" width="14" height="14" rx="2" stroke="var(--gold)"></rect>
+                                                <circle cx="190" cy="195" r="7"></circle>
+                                                <circle cx="210" cy="195" r="7"></circle>
+                                                <circle cx="72" cy="195" r="7.5" stroke="var(--accent)"></circle>
+                                                <circle cx="268" cy="195" r="7.5" stroke="var(--accent)"></circle></g>
+                                            <g stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"><path d="M105 90 L115 100 M115 90 L105 100"></path>
+                                                <path d="M225 90 L235 100 M235 90 L225 100"></path>
+                                                <path d="M165 65 L175 75 M175 65 L165 75"></path></g>
+                                            <circle r="4" fill="#ffffff"><animateMotion dur="2.6s" repeatCount="indefinite" path="M72 195 L72 115 L145 55"></animateMotion></circle></svg></div></div></div></div></div></section>
+
+        
+        <section class="section experience-section scene-panel" data-scene="04" data-theme="dark" id="experience" aria-labelledby="experience-title"><div class="experience-grid"><div class="experience-intro reveal-up"><p class="kicker"><span class="kicker-chip">Professional Drive</span></p>
+                    <h2 id="experience-title">TECHNICAL OWNERSHIP, <em class="varsity-accent">END TO END.</em></h2>
+                    <p class="experience-copy">
+                        At Imagine Software, I lead critical healthcare billing work from architecture through production,
+                        balancing correctness, speed, maintainability, and team momentum. My MBA studies add a business lens
+                        that keeps technical choices connected to customer and organizational value.
+                    </p>
+
+                    <div class="tenure-card"><div class="tenure-meta"><span class="tenure-badge">CURRENT ROLE</span>
+                            <span class="tenure-years">2018 <span aria-hidden="true">→</span> PRESENT</span></div>
+                        <h3>Lead Software Engineer</h3>
+                        <p>Imagine Software <span>· Technology Partners Inc.</span></p></div></div>
+
+                <div class="timeline-stage" id="experience-timeline"><div class="timeline-rail" aria-hidden="true"><div class="timeline-rail-fill" id="timeline-fill"></div></div>
+
+                    <div class="impact-list"><article class="impact-card reveal-up" data-tilt="subtle"><div class="card-spotlight" aria-hidden="true"></div>
+                            <span class="milestone-dot" aria-hidden="true">40</span>
+                            <div class="impact-body"><div class="impact-meta"><span>MODERNIZATION</span>
+                                    <span>VB.NET → C# AUTOMATION</span></div>
+                                <h4>Modernized a major platform</h4>
+                                <p>Architected a large-scale VB.NET to C# migration and built an automated source-to-source conversion tool, cutting hundreds of hours of manual effort.</p></div></article>
+
+                        <article class="impact-card reveal-up" data-tilt="subtle"><div class="card-spotlight" aria-hidden="true"></div>
+                            <span class="milestone-dot" aria-hidden="true">25</span>
+                            <div class="impact-body"><div class="impact-meta"><span>PRODUCT OWNERSHIP</span>
+                                    <span>CONCEPT → PRODUCTION</span></div>
+                                <h4>Owned new product direction</h4>
+                                <p>Guided initiatives from early concept through deployment, operational support, and long-term maintenance.</p></div></article>
+
+                        <article class="impact-card reveal-up" data-tilt="subtle"><div class="card-spotlight" aria-hidden="true"></div>
+                            <span class="milestone-dot" aria-hidden="true">10</span>
+                            <div class="impact-body"><div class="impact-meta"><span>ENGINEERING BAR</span>
+                                    <span>ARCHITECTURE &amp; MENTORSHIP</span></div>
+                                <h4>Raised the engineering bar</h4>
+                                <p>Mentored engineers, established review standards and workflows, and served as the department’s escalation point for difficult architecture and performance problems.</p></div></article>
+
+                        <article class="impact-card reveal-up" data-tilt="subtle"><div class="card-spotlight" aria-hidden="true"></div>
+                            <span class="milestone-dot" aria-hidden="true">TD</span>
+                            <div class="impact-body"><div class="impact-meta"><span>TEAM DELIVERY</span>
+                                    <span>AGILE &amp; CROSS-FUNCTIONAL</span></div>
+                                <h4>Improved team delivery</h4>
+                                <p>Facilitated daily Scrum ceremonies, unblocked cross-functional dependencies, and helped make delivery more predictable.</p></div></article></div></div></div></section>
+
+        
+        <section class="section credentials-section scene-panel" data-scene="05" data-theme="light" id="education" aria-labelledby="credentials-title"><div class="section-shell-inner"><div class="section-header reveal-up"><div class="section-title-group"><p class="kicker"><span class="kicker-chip">Education</span></p>
+                        <h2 id="credentials-title">TECHNICAL DEPTH.<br><em class="varsity-accent">BUSINESS PERSPECTIVE.</em></h2></div>
+                    <p class="section-lead">
+                        Each program adds another lens for turning complex technical work into decisions that make sense to teams, customers, and the business.
+                    </p></div>
+
+                <div class="credential-grid"><article class="program-card program-card--citadel reveal-up" data-tilt="card"><div class="program-stripe" aria-hidden="true"></div>
+                            <div class="card-spotlight card-spotlight--warm" aria-hidden="true"></div>
+                            <span class="program-watermark" aria-hidden="true">MBA</span>
+
+                            <div class="program-top"><div class="school-logo-wrap school-logo-citadel"><img src="https://www.michaelrobinsonjr.com/assets/logos/citadel.svg" alt="The Citadel, Military College of South Carolina logo" /></div>
+                                <span class="program-year program-year--active">Currently enrolled</span></div>
+
+                            <div class="program-mid"><div class="program-copy"><p class="school-name">The Citadel, Military College of South Carolina</p>
+                                    <h3>Master of Business Administration</h3><span class="program-note">Bridging business goals and technical execution</span></div>
+                                <div class="program-mascot-badge" aria-hidden="true"><img class="mascot-img mascot-citadel" src="https://www.michaelrobinsonjr.com/assets/mascots/citadel-bulldog-mark.png" alt /></div></div>
+
+                            <div class="program-foot"><span class="program-nickname">THE CITADEL BULLDOGS</span>
+                                <button type="button" class="theme-activate-btn " data-cursor="magnetic">USE SCHOOL COLORS</button></div></article><article class="program-card program-card--texas reveal-up" data-tilt="card"><div class="program-stripe" aria-hidden="true"></div>
+                            <div class="card-spotlight card-spotlight--warm" aria-hidden="true"></div>
+                            <span class="program-watermark" aria-hidden="true">AI</span>
+
+                            <div class="program-top"><div class="school-logo-wrap school-logo-texas"><img src="https://www.michaelrobinsonjr.com/assets/logos/ut-austin.png" alt="The University of Texas at Austin logo" /></div>
+                                <span class="program-year ">2025</span></div>
+
+                            <div class="program-mid"><div class="program-copy"><p class="school-name">The University of Texas at Austin</p>
+                                    <h3>M.S. Artificial Intelligence</h3><span class="program-note">Machine learning, optimization &amp; intelligent systems</span></div>
+                                <div class="program-mascot-badge" aria-hidden="true"><img class="mascot-img mascot-texas" src="https://www.michaelrobinsonjr.com/assets/mascots/texas-longhorn-mark.png" alt /></div></div>
+
+                            <div class="program-foot"><span class="program-nickname">TEXAS LONGHORNS</span>
+                                <button type="button" class="theme-activate-btn is-active" data-cursor="magnetic">ACTIVE SCHOOL COLORS</button></div></article><article class="program-card program-card--louisville reveal-up" data-tilt="card"><div class="program-stripe" aria-hidden="true"></div>
+                            <div class="card-spotlight card-spotlight--warm" aria-hidden="true"></div>
+                            <span class="program-watermark" aria-hidden="true">CS</span>
+
+                            <div class="program-top"><div class="school-logo-wrap school-logo-louisville"><img src="https://www.michaelrobinsonjr.com/assets/logos/louisville.png" alt="University of Louisville logo" /></div>
+                                <span class="program-year ">2022</span></div>
+
+                            <div class="program-mid"><div class="program-copy"><p class="school-name">University of Louisville</p>
+                                    <h3>M.S. Computer Science</h3><span class="program-note">Systems foundations, algorithms &amp; software engineering</span></div>
+                                <div class="program-mascot-badge" aria-hidden="true"><img class="mascot-img mascot-louisville" src="https://www.michaelrobinsonjr.com/assets/mascots/louisville-cardinal-mark.png" alt /></div></div>
+
+                            <div class="program-foot"><span class="program-nickname">LOUISVILLE CARDINALS</span>
+                                <button type="button" class="theme-activate-btn " data-cursor="magnetic">USE SCHOOL COLORS</button></div></article><article class="program-card program-card--rowan reveal-up" data-tilt="card"><div class="program-stripe" aria-hidden="true"></div>
+                            <div class="card-spotlight card-spotlight--warm" aria-hidden="true"></div>
+                            <span class="program-watermark" aria-hidden="true">CI</span>
+
+                            <div class="program-top"><div class="school-logo-wrap school-logo-rowan"><img src="https://www.michaelrobinsonjr.com/assets/logos/rowan.png" alt="Rowan University logo" /></div>
+                                <span class="program-year ">2017</span></div>
+
+                            <div class="program-mid"><div class="program-copy"><p class="school-name">Rowan University</p>
+                                    <h3>B.A. Computing &amp; Informatics</h3><span class="program-note">Minor in Computer Science</span></div>
+                                <div class="program-mascot-badge" aria-hidden="true"><img class="mascot-img mascot-rowan" src="https://www.michaelrobinsonjr.com/assets/mascots/rowan-prof-mark.png" alt /></div></div>
+
+                            <div class="program-foot"><span class="program-nickname">ROWAN PROFS</span>
+                                <button type="button" class="theme-activate-btn " data-cursor="magnetic">USE SCHOOL COLORS</button></div></article></div>
+
+                
+                <div class="certifications-plaque reveal-up"><span class="cert-kicker">CERTIFICATIONS</span>
+                    <div class="cert-items"><strong>Professional Scrum Master I</strong>
+                        <span class="cert-divider" aria-hidden="true">◆</span>
+                        <strong>Snowflake SnowPro Associate</strong></div></div></div></section>
+
+        
+        <section class="contact-section scene-panel" data-scene="06" data-theme="dark" id="contact" aria-labelledby="contact-title"><canvas class="contact-canvas" id="contact-field" aria-hidden="true"></canvas>
+            <div class="contact-shell"><div class="contact-inner reveal-up"><p class="kicker"><span class="kicker-chip">Start a Conversation</span></p>
+                    <h2 id="contact-title">
+                        HAVE A COMPLEX BUSINESS PROBLEM?<br>
+                        <em class="varsity-accent">LET’S TURN IT INTO CLEAR, RESILIENT SOFTWARE.</em></h2>
+                    <p class="employer-code-note"><strong>Prospective employers:</strong> Code samples that I can share are available upon request.</p><div class="contact-actions"><button class="portal-button" type="button" data-magnetic data-cursor="action"><span class="portal-text">Start the conversation</span>
+                            <span class="portal-circle" aria-hidden="true">↗</span></button>
+                        <a class="portal-secondary" href="https://www.linkedin.com/in/michael-robinson-jr-570a03158" target="_blank" rel="noopener noreferrer" data-magnetic data-cursor="magnetic"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                            <span>Connect on LinkedIn</span>
+                            <span aria-hidden="true">↗</span></a></div></div></div></section></main>
+
+    <footer class="site-footer" data-theme="dark"><div class="footer-inner"><div class="footer-left"><span class="footer-mark">MR</span>
+                <p>Michael Gary Robinson Jr. — Bridging business and technology</p></div>
+            <div class="footer-actions"><a class="footer-linkedin" href="https://www.linkedin.com/in/michael-robinson-jr-570a03158" target="_blank" rel="noopener noreferrer" data-magnetic data-cursor="magnetic"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                    <span>LinkedIn</span>
+                    <span aria-hidden="true">↗</span></a>
+                <a class="back-to-top" href="#top" data-magnetic data-cursor="magnetic">Back to top <span aria-hidden="true">↑</span></a></div></div></footer></div>
+
+<template id="diagram-ai"><svg class="viz-svg" viewBox="0 0 340 260" fill="none">
+                                            <g stroke="currentColor" stroke-opacity="0.1" stroke-width="1">
+                                                <path d="M16 65 H324 M16 130 H324 M16 195 H324" />
+                                            </g>
+                                            <g stroke="rgba(255,255,255,0.2)" stroke-width="1.2">
+                                                <path d="M62 72 L170 50 M62 72 L170 104 M62 72 L170 156 M62 130 L170 50 M62 130 L170 104 M62 130 L170 156 M62 130 L170 210 M62 188 L170 104 M62 188 L170 156 M62 188 L170 210" />
+                                                <path d="M170 50 L278 96 M170 104 L278 96 M170 104 L278 164 M170 156 L278 96 M170 156 L278 164 M170 210 L278 164" />
+                                            </g>
+                                            <path class="play-route" d="M62 130 L170 104 L278 96" stroke="var(--accent)" stroke-width="2.5" />
+                                            <path class="play-route play-delay" d="M62 188 L170 156 L278 164" stroke="var(--gold)" stroke-width="2" />
+                                            <circle cx="62" cy="72" r="6" fill="#ffffff" />
+                                            <circle cx="62" cy="130" r="8" fill="var(--accent)" />
+                                            <circle cx="62" cy="188" r="6" fill="#ffffff" />
+                                            <circle cx="170" cy="50" r="6" fill="#ffffff" />
+                                            <circle cx="170" cy="104" r="7.5" fill="var(--accent)" />
+                                            <circle cx="170" cy="156" r="7.5" fill="var(--gold)" />
+                                            <circle cx="170" cy="210" r="6" fill="#ffffff" />
+                                            <circle class="viz-pulse-ring" cx="278" cy="96" r="18" stroke="var(--accent)" stroke-opacity="0.45" />
+                                            <circle cx="278" cy="96" r="8" fill="var(--accent)" />
+                                            <circle cx="278" cy="164" r="7" fill="var(--gold)" />
+                                            <circle r="4" fill="#ffffff">
+                                                <animateMotion dur="2s" repeatCount="indefinite" path="M62 130 L170 104 L278 96" />
+                                            </circle>
+                                        </svg></template><template id="diagram-data"><svg class="viz-svg" viewBox="0 0 340 260" fill="none">
+                                            <g stroke="currentColor" stroke-opacity="0.1" stroke-width="1">
+                                                <path d="M16 65 H324 M16 130 H324 M16 195 H324" />
+                                            </g>
+                                            <path class="play-route" d="M44 65 C115 65, 115 130, 180 130 C245 130, 245 88, 298 88" stroke="var(--accent)" stroke-width="2.4" />
+                                            <path class="play-route play-delay" d="M44 130 H298" stroke="rgba(255,255,255,0.5)" stroke-width="1.6" stroke-dasharray="5 5" />
+                                            <path class="play-route" d="M44 195 C115 195, 115 130, 180 130 C245 130, 245 172, 298 172" stroke="var(--gold)" stroke-width="2.2" />
+                                            <polygon points="180,92 216,130 180,168 144,130" fill="rgba(255,255,255,0.06)" stroke="var(--accent)" stroke-width="2" />
+                                            <circle cx="180" cy="130" r="6" fill="var(--gold)" />
+                                            <rect x="30" y="56" width="16" height="16" rx="2" fill="#ffffff" />
+                                            <rect x="30" y="122" width="16" height="16" rx="2" fill="var(--accent)" />
+                                            <rect x="30" y="187" width="16" height="16" rx="2" fill="var(--gold)" />
+                                            <polygon points="304,88 292,81 292,95" fill="var(--accent)" />
+                                            <polygon points="304,172 292,165 292,179" fill="var(--gold)" />
+                                            <circle r="4" fill="#ffffff">
+                                                <animateMotion dur="2.5s" repeatCount="indefinite" path="M44 65 C115 65, 115 130, 180 130 C245 130, 245 88, 298 88" />
+                                            </circle>
+                                        </svg></template><template id="diagram-languages"><svg class="viz-svg" viewBox="0 0 340 260" fill="none">
+                                            <g stroke="currentColor" stroke-opacity="0.1" stroke-width="1">
+                                                <path d="M16 65 H324 M16 130 H324 M16 195 H324" />
+                                            </g>
+                                            <g class="viz-orbit-slow" style="transform-origin: 170px 130px;">
+                                                <circle cx="170" cy="130" r="90" stroke="rgba(255,255,255,0.22)" stroke-dasharray="6 8" />
+                                                <circle cx="170" cy="40" r="5.5" fill="var(--accent)" />
+                                                <circle cx="260" cy="130" r="5.5" fill="var(--gold)" />
+                                                <circle cx="170" cy="220" r="5.5" fill="#ffffff" />
+                                                <circle cx="80" cy="130" r="5.5" fill="var(--accent)" />
+                                            </g>
+                                            <g class="viz-orbit-rev" style="transform-origin: 170px 130px;">
+                                                <circle cx="170" cy="130" r="56" stroke="var(--accent)" stroke-opacity="0.7" stroke-width="1.8" stroke-dasharray="22 10" />
+                                                <circle cx="210" cy="90" r="5" fill="#ffffff" />
+                                                <circle cx="130" cy="170" r="5" fill="var(--gold)" />
+                                            </g>
+                                            <text x="170" y="137" text-anchor="middle" fill="#ffffff" font-family="Barlow Condensed, sans-serif" font-size="24" font-weight="800" letter-spacing="2">&lt;/&gt;</text>
+                                        </svg></template><template id="diagram-leadership"><svg class="viz-svg" viewBox="0 0 340 260" role="img" aria-label="Leadership formation"><g fill="none" stroke="var(--accent)" stroke-width="2"><path d="M170 42 286 105 240 205H100L54 105z M170 42V130m116-25-116 25m70 75-70-75m-70 75 70-75M54 105l116 25"/><circle cx="170" cy="130" r="28"/></g><g fill="var(--text-primary)" font-size="11" text-anchor="middle" font-family="var(--font-mono)"><text x="170" y="133">LEAD</text><text x="170" y="30">STRATEGY</text><text x="284" y="95">TEAMS</text><text x="240" y="224">DELIVERY</text><text x="100" y="224">GROWTH</text><text x="54" y="94">PRACTICE</text></g></svg></template><template id="diagram-systems"><svg class="viz-svg" viewBox="0 0 340 260" fill="none">
+                                            <g stroke="currentColor" stroke-opacity="0.1" stroke-width="1">
+                                                <path d="M16 60 H324 M16 130 H324 M16 200 H324" />
+                                                <path d="M120 45 V225 M220 45 V225" stroke-dasharray="3 11" />
+                                            </g>
+                                            <path class="play-route" d="M72 195 L72 115 L145 55" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path class="play-route play-delay" d="M268 195 L268 115 L195 55" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path class="play-route" d="M170 205 L170 140 L250 105" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 5" />
+                                            <polygon points="148,52 135,54 143,64" fill="var(--accent)" />
+                                            <polygon points="192,52 205,54 197,64" fill="var(--accent)" />
+                                            <polygon points="254,103 241,102 246,112" fill="var(--gold)" />
+                                            <g stroke="#ffffff" stroke-width="2.2" fill="#0d1624">
+                                                <circle cx="130" cy="195" r="7" />
+                                                <circle cx="150" cy="195" r="7" />
+                                                <rect x="163" y="188" width="14" height="14" rx="2" stroke="var(--gold)" />
+                                                <circle cx="190" cy="195" r="7" />
+                                                <circle cx="210" cy="195" r="7" />
+                                                <circle cx="72" cy="195" r="7.5" stroke="var(--accent)" />
+                                                <circle cx="268" cy="195" r="7.5" stroke="var(--accent)" />
+                                            </g>
+                                            <g stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round">
+                                                <path d="M105 90 L115 100 M115 90 L105 100" />
+                                                <path d="M225 90 L235 100 M235 90 L225 100" />
+                                                <path d="M165 65 L175 75 M175 65 L165 75" />
+                                            </g>
+                                            <circle r="4" fill="#ffffff">
+                                                <animateMotion dur="2.6s" repeatCount="indefinite" path="M72 195 L72 115 L145 55" />
+                                            </circle>
+                                        </svg></template><script type="module" src="original-motion.js"></script><script defer src="github-controls.js"></script></body></html>

@@ -1,0 +1,83 @@
+/* /Components/Layout/MainLayout.razor.rz.scp.css */
+#blazor-error-ui[b-60wgiv30si] {
+    color-scheme: light only;
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss[b-60wgiv30si] {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }
+/* /Components/Layout/ReconnectModal.razor.rz.scp.css */
+.components-reconnect-first-attempt-visible[b-iigdlvbcn3],
+.components-reconnect-repeated-attempt-visible[b-iigdlvbcn3],
+.components-reconnect-failed-visible[b-iigdlvbcn3],
+.components-pause-visible[b-iigdlvbcn3],
+.components-resume-failed-visible[b-iigdlvbcn3],
+.components-rejoining-animation[b-iigdlvbcn3] { display: none; }
+
+#components-reconnect-modal.components-reconnect-show:not(.components-reconnect-retrying):not(.components-reconnect-failed):not(.components-reconnect-paused):not(.components-reconnect-resume-failed) .components-reconnect-first-attempt-visible[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-show:not(.components-reconnect-failed):not(.components-reconnect-paused):not(.components-reconnect-resume-failed) .components-rejoining-animation[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-retrying .components-reconnect-repeated-attempt-visible[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-retrying:not(.components-reconnect-failed) .components-rejoining-animation[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-failed .components-reconnect-failed-visible[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-paused .components-pause-visible[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-resume-failed .components-resume-failed-visible[b-iigdlvbcn3] { display: block; }
+
+#components-reconnect-modal[b-iigdlvbcn3] {
+    width: min(calc(100% - 2rem), 28rem);
+    max-height: calc(100% - 2rem);
+    margin: auto;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(246, 238, 228, .18);
+    border-radius: 1.4rem;
+    color: #f6eee4;
+    background: #24211f;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, .5);
+}
+
+#components-reconnect-modal[open][b-iigdlvbcn3] { animation: connection-appear-b-iigdlvbcn3 .25s ease-out both; }
+#components-reconnect-modal[b-iigdlvbcn3]::backdrop { background: rgba(10, 9, 8, .72); backdrop-filter: blur(8px); }
+
+.connection-card[b-iigdlvbcn3] { position: relative; padding: clamp(1.6rem, 6vw, 2.5rem); font-family: "DM Sans", sans-serif; }
+.connection-card[b-iigdlvbcn3]::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: #ff7926; }
+.connection-symbol[b-iigdlvbcn3] { display: flex; align-items: center; justify-content: center; gap: .35rem; width: 3.2rem; height: 3.2rem; margin-bottom: 1.5rem; border: 1px solid rgba(255, 121, 38, .4); border-radius: 1rem; background: rgba(255, 121, 38, .1); }
+.connection-symbol span[b-iigdlvbcn3] { width: .35rem; height: .35rem; border-radius: 50%; background: #ff7926; animation: connection-pulse-b-iigdlvbcn3 1.2s ease-in-out infinite; }
+.connection-symbol span:nth-child(2)[b-iigdlvbcn3] { animation-delay: .15s; }
+.connection-symbol span:nth-child(3)[b-iigdlvbcn3] { animation-delay: .3s; }
+.connection-eyebrow[b-iigdlvbcn3] { margin: 0 0 .4rem; color: #ff9b5e; font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+#components-reconnect-modal h2[b-iigdlvbcn3] { margin: 0; font-family: "Space Grotesk", sans-serif; font-size: clamp(1.8rem, 5vw, 2.3rem); line-height: 1.1; letter-spacing: -.04em; }
+.connection-message[b-iigdlvbcn3] { min-height: 4.2rem; margin-top: .9rem; }
+.connection-message p[b-iigdlvbcn3] { margin: 0; color: #c8bdb2; line-height: 1.55; }
+.connection-progress[b-iigdlvbcn3] { height: 3px; overflow: hidden; border-radius: 99px; background: rgba(246, 238, 228, .14); }
+.connection-progress span[b-iigdlvbcn3] { display: block; width: 35%; height: 100%; border-radius: inherit; background: #ff7926; animation: connection-travel-b-iigdlvbcn3 1.5s ease-in-out infinite; }
+
+#components-reconnect-modal button[b-iigdlvbcn3] { align-items: center; justify-content: center; gap: .6rem; min-height: 2.9rem; padding: .65rem 1.1rem; border: 0; border-radius: 999px; color: #181818; background: #ff7926; font: 700 .9rem "DM Sans", sans-serif; cursor: pointer; }
+#components-reconnect-modal button.components-reconnect-failed-visible[b-iigdlvbcn3],
+#components-reconnect-modal button.components-pause-visible[b-iigdlvbcn3],
+#components-reconnect-modal button.components-resume-failed-visible[b-iigdlvbcn3] { display: none; }
+#components-reconnect-modal.components-reconnect-failed button.components-reconnect-failed-visible[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-paused button.components-pause-visible[b-iigdlvbcn3],
+#components-reconnect-modal.components-reconnect-resume-failed button.components-resume-failed-visible[b-iigdlvbcn3] { display: inline-flex; }
+#components-reconnect-modal button:hover[b-iigdlvbcn3] { background: #fff; }
+#components-reconnect-modal button:focus-visible[b-iigdlvbcn3] { outline: 3px solid #fff; outline-offset: 3px; }
+
+@keyframes connection-appear-b-iigdlvbcn3 { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes connection-pulse-b-iigdlvbcn3 { 0%, 70%, 100% { opacity: .45; transform: translateY(0); } 35% { opacity: 1; transform: translateY(-4px); } }
+@keyframes connection-travel-b-iigdlvbcn3 { from { transform: translateX(-110%); } to { transform: translateX(300%); } }
+@media (prefers-reduced-motion: reduce) {
+    #components-reconnect-modal[open][b-iigdlvbcn3], .connection-symbol span[b-iigdlvbcn3], .connection-progress span[b-iigdlvbcn3] { animation: none; }
+    .connection-progress span[b-iigdlvbcn3] { width: 100%; }
+}

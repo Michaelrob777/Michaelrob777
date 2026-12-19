@@ -6,7 +6,7 @@
 
 I build and modernize software in regulated environments. I use experiments and validation to understand what a model does well, where it fails, and whether it fits the job.
 
-[View the designed portfolio](https://michaelrob777.github.io/Michaelrob777/) · [Personal website](https://www.michaelrobinsonjr.com/) · [Case studies](#selected-work)
+[View the designed portfolio](https://michaelrob777.github.io/Michaelrob777/) · [Personal website](https://www.michaelrobinsonjr.com/) · [Designed case-study gallery](https://michaelrob777.github.io/Michaelrob777/#github-case-studies)
 
 ## Selected work
 
@@ -17,6 +17,8 @@ I build and modernize software in regulated environments. I use experiments and 
 | **[SuperTuxKart image classification](projects/supertuxkart-image-classification/README.md)** | Compact PyTorch CNN and TensorBoard validation | **91.05% peak validation accuracy** on simulator images |
 
 The case studies summarize the experiments without redistributing course code, datasets, or model weights.
+
+**Prospective employers:** Code samples that I can share are available upon request. [Get in touch](https://www.michaelrobinsonjr.com/#contact).
 
 ## Education
 
