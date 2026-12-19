@@ -6,7 +6,7 @@
 
 I build and modernize software in regulated environments. I use experiments and validation to understand what a model does well, where it fails, and whether it fits the job.
 
-[Personal website](https://www.michaelrobinsonjr.com/) · [Go to the case studies](#selected-work)
+[View the designed portfolio](https://michaelrob777.github.io/Michaelrob777/) · [Personal website](https://www.michaelrobinsonjr.com/) · [Case studies](#selected-work)
 
 ## Selected work
 
