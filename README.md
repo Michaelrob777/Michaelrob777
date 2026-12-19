@@ -22,5 +22,7 @@ The case studies summarize the experiments without redistributing course code, d
 
 ## Education
 
-- **M.S., Artificial Intelligence** · The University of Texas at Austin
-- **M.S., Computer Science** · University of Louisville
+- **Master of Business Administration** · The Citadel, Military College of South Carolina · Currently enrolled
+- **M.S. Artificial Intelligence** · The University of Texas at Austin · 2025
+- **M.S. Computer Science** · University of Louisville · 2022
+- **B.A. Computing & Informatics** · Rowan University · 2017 · Minor in Computer Science
