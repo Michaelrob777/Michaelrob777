@@ -1,17 +1,24 @@
 # Michael Robinson
 
-**Lead Software Engineer | Software modernization and applied AI**
+![Michael Robinson. Clear, resilient software. Lead Software Engineer and applied AI.](docs/banner.svg)
 
-I build and modernize software in regulated environments. My graduate projects explore how to test models, compare approaches fairly, and make their limitations clear.
+**Lead Software Engineer · Software modernization · Applied AI**
 
-## Selected UT Austin projects
+I build and modernize software in regulated environments. I use experiments and validation to understand what a model does well, where it fails, and whether it fits the job.
 
-- **[Classifying BBC news articles](projects/bbc-news-classification/README.md):** Compared supervised CNN-RNN classification with LDA and BERTopic topic discovery.
-- **[Testing ELECTRA-small on contrast examples](projects/electra-robustness/README.md):** Explored how synonym-based training augmentation affects model predictions on contrast examples.
+[Personal website](https://www.michaelrobinsonjr.com/) · [Go to the case studies](#selected-work)
 
-- **[Image classification in SuperTuxKart](projects/supertuxkart-image-classification/README.md):** Trained a compact PyTorch CNN with 91.05% peak validation accuracy on the simulator dataset.
+## Selected work
+
+| Project | Focus | Result |
+| :--- | :--- | :--- |
+| **[BBC news classification](projects/bbc-news-classification/README.md)** | Supervised CNN-RNN classification compared with LDA and BERTopic topic discovery | **95.73% held-out accuracy** for the CNN-RNN |
+| **[ELECTRA robustness](projects/electra-robustness/README.md)** | Synonym-based training augmentation and natural language inference contrast examples | Exploratory comparison against standard training |
+| **[SuperTuxKart image classification](projects/supertuxkart-image-classification/README.md)** | Compact PyTorch CNN and TensorBoard validation | **91.05% peak validation accuracy** on simulator images |
+
+The case studies summarize the experiments without redistributing course code, datasets, or model weights.
 
 ## Education
 
-- M.S., Artificial Intelligence, The University of Texas at Austin
-- M.S., Computer Science, University of Louisville
+- **M.S., Artificial Intelligence** · The University of Texas at Austin
+- **M.S., Computer Science** · University of Louisville

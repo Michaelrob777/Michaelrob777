@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080d14">
+<meta name="description" content="Selected engineering and applied AI case studies from Michael Robinson.">
+<title>Michael Robinson | Engineering Portfolio</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="portfolio.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#main" aria-label="Michael Robinson, portfolio home"><img src="mark.svg" alt="" width="38" height="38"><span>MICHAEL ROBINSON<small>ENGINEERING PORTFOLIO</small></span></a>
+    <nav aria-label="Portfolio"><a href="#work">Case studies</a><a href="#education">Education</a><a href="https://www.michaelrobinsonjr.com/">Personal site <span aria-hidden="true">↗</span></a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> LEAD SOFTWARE ENGINEER</p>
+        <h1 id="title">CLEAR, <em>RESILIENT</em><br> SOFTWARE.</h1>
+        <p class="intro">I build and modernize software in regulated environments. This portfolio shows how I approach applied AI: test the model, check where it fails, and make the limits clear.</p>
+        <div class="actions"><a class="button primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a><a class="button quiet" href="https://github.com/Michaelrob777">GitHub profile <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="player">
+        <div class="player-top"><span>ENGINEERING</span><span>MR / JR</span></div>
+        <div class="portrait"><img src="https://www.michaelrobinsonjr.com/assets/michael-robinson.png" width="1122" height="1402" alt="Michael Robinson in the football trading-card style of his personal website" fetchpriority="high"></div>
+        <div class="player-bottom"><span>MICHAEL<br><strong>ROBINSON</strong></span><span class="player-pos">LEAD<br>SWE</span></div>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <p class="kicker"><span></span> 01 / SELECTED WORK</p>
+      <div class="section-head"><h2 id="work-title">THE <em>CASE STUDIES.</em></h2><p>Three UT Austin projects, from language models to computer vision.</p></div>
+      <div class="grid">
+        <article class="project" aria-labelledby="bbc-title">
+          <div class="score"><span>01 / TEXT CLASSIFICATION</span><strong>95.73<span>%</span></strong><small>HELD-OUT ACCURACY</small><i aria-hidden="true"></i></div>
+          <div class="project-copy">
+            <h3 id="bbc-title">BBC news classification</h3>
+            <p>Compared a supervised CNN-RNN with LDA and BERTopic. Kept classification accuracy separate from topic coherence because they measure different things.</p>
+            <ul class="tags" aria-label="Technologies"><li>TensorFlow</li><li>Gensim</li><li>BERTopic</li></ul>
+            <a class="project-link" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/bbc-news-classification/README.md">Read the BBC case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project" aria-labelledby="nli-title">
+          <div class="score"><span>02 / MODEL EVALUATION</span><strong class="score-word">NLI</strong><small>ELECTRA-SMALL · CONTRAST SETS</small><i aria-hidden="true"></i></div>
+          <div class="project-copy">
+            <h3 id="nli-title">ELECTRA robustness</h3>
+            <p>Tested whether synonym-based training augmentation helped an inference model handle contrast examples. The result was exploratory, not a broad robustness claim.</p>
+            <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>Transformers</li><li>SNLI</li></ul>
+            <a class="project-link" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/electra-robustness/README.md">Read the ELECTRA case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project" aria-labelledby="vision-title">
+          <div class="score"><span>03 / COMPUTER VISION</span><strong>91.05<span>%</span></strong><small>PEAK VALIDATION ACCURACY</small><i aria-hidden="true"></i></div>
+          <div class="project-copy">
+            <h3 id="vision-title">SuperTuxKart image classification</h3>
+            <p>Trained a compact CNN on six simulator image categories and tracked its validation performance in TensorBoard.</p>
+            <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>torchvision</li><li>TensorBoard</li></ul>
+            <a class="project-link" href="https://github.com/Michaelrob777/Michaelrob777/blob/main/projects/supertuxkart-image-classification/README.md">Read the SuperTuxKart case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="footnote">Case studies summarize the experiments. Course code, datasets, and model weights are not distributed here.</p>
+    </div>
+  </section>
+  <section id="education" class="education" aria-labelledby="education-title">
+    <div class="wrap ed-grid">
+      <div><p class="kicker"><span></span> 02 / EDUCATION</p><h2 id="education-title">TECHNICAL <em>DEPTH.</em></h2></div>
+      <dl><div><dt>M.S., Artificial Intelligence</dt><dd>The University of Texas at Austin</dd></div><div><dt>M.S., Computer Science</dt><dd>University of Louisville</dd></div></dl>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap end"><p>MICHAEL ROBINSON <span> / </span> ENGINEERING PORTFOLIO</p><a href="https://www.michaelrobinsonjr.com/">Back to michaelrobinsonjr.com <span aria-hidden="true">↗</span></a></div></footer>
+</body>
+</html>
