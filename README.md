@@ -1,14 +1,13 @@
 # Michael Robinson
 
-**Lead Software Engineer | Software architecture, modernization, and applied AI**
+**Lead Software Engineer | Software modernization and applied AI**
 
-I build and modernize software in regulated environments. I focus on making complex systems easier to operate, maintain, and trust.
+I build and modernize software in regulated environments. My graduate projects explore how to test models, compare approaches fairly, and make their limitations clear.
 
-## Selected work
+## Selected UT Austin projects
 
-### [Cooksbook](projects/cooksbook/README.md)
-
-A Java web application I built in 2022 for sharing and managing recipes. This case study explains how JSP views, Java servlets, and a pooled JDBC connection worked together. It includes selected original source.
+- **[Classifying BBC news articles](projects/bbc-news-classification/README.md):** Compared supervised CNN-RNN classification with LDA and BERTopic topic discovery.
+- **[Testing ELECTRA-small on contrast examples](projects/electra-robustness/README.md):** Explored how synonym-based training augmentation affects model predictions on contrast examples.
 
 ## Education
 
